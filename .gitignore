@@ -1,0 +1,23 @@
+# Secrets and local configuration
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local database
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+*.db
+*.sqlite
+*.sqlite3
